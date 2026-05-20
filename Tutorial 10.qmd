@@ -1,0 +1,14 @@
+---
+title: "Tutorial 10"
+format: html
+editor: visual
+---
+
+```{r}
+1 + 1
+```
+
+```{r}
+#| echo: false
+2 * 2
+```
